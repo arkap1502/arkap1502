@@ -74,18 +74,17 @@ Off-screen           Introvert by default, extrovert in the terminal
 <div align="center">
 
 <!--
-  Cards are served by GitHub Stats Extended, the actively maintained successor of
-  github-readme-stats (the old vercel.app endpoint is paused and kept serving a
-  stale snapshot: 347 commits / 487 contributions). Same design, live data.
-  cache_seconds keeps the cards from sitting on a day-old render.
+  These SVGs are rendered by .github/workflows/update-cards.yml every 3 hours and
+  committed to profile/, so the numbers track the live contribution graph instead
+  of a third-party image cache. Edit the design in the workflow / scripts, not here.
 -->
 
-<img height="175" src="https://github-stats-extended.vercel.app/api?username=arkap1502&show_icons=true&theme=synthwave&bg_color=0d1117&title_color=00f5ff&icon_color=ff007f&text_color=e2e8f0&border_color=00f5ff&cache_seconds=1800" alt="GitHub stats" />
-<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arkap1502&layout=compact&theme=synthwave&bg_color=0d1117&title_color=00f5ff&text_color=e2e8f0&border_color=ff007f&cache_seconds=1800" alt="Most used languages" />
+<img height="175" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="175" src="./profile/top-langs.svg" alt="Most used languages" />
 
 <br/>
 
-![GitHub streak](https://streak-stats.demolab.com?user=arkap1502&card_width=720&background=0d1117&border=00f5ff&stroke=1f2937&ring=00f5ff&fire=ff007f&currStreakNum=ff007f&sideNums=00f5ff&currStreakLabel=00f5ff&sideLabels=a855f7&dates=94a3b8)
+![GitHub streak](./profile/streak.svg)
 
 </div>
 
