@@ -1,8 +1,8 @@
 name: Update profile cards
 
-# Keeps the cards in section 03 of the README in sync with the live GitHub data.
-# The SVGs are rendered here and committed, so nothing depends on a public
-# server staying up and the numbers can never freeze on an old snapshot.
+# Renders profile/stats.svg, profile/top-langs.svg and profile/streak.svg from
+# live GitHub data, then commits them. Nothing here depends on a third-party
+# image host, so the cards cannot freeze on an old snapshot or 503.
 on:
   schedule:
     - cron: "0 */3 * * *" # every 3 hours (UTC)
@@ -26,26 +26,15 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      - name: Stats card
-        uses: stats-organization/github-readme-stats-action@v2
+      - uses: actions/setup-node@v6
         with:
-          card: stats
-          options: username=arkap1502&show_icons=true&theme=synthwave&bg_color=0d1117&title_color=00f5ff&icon_color=ff007f&text_color=e2e8f0&border_color=00f5ff
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          node-version: 22
 
-      - name: Top languages card
-        uses: stats-organization/github-readme-stats-action@v2
-        with:
-          card: top-langs
-          options: username=arkap1502&layout=compact&langs_count=6&theme=synthwave&bg_color=0d1117&title_color=00f5ff&text_color=e2e8f0&border_color=ff007f
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Streak card
-        run: node scripts/generate-streak.mjs
+      - name: Render cards
+        run: node scripts/generate-cards.mjs
         env:
           GITHUB_LOGIN: arkap1502
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Commit refreshed cards
         run: |

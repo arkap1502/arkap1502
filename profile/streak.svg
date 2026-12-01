@@ -9,12 +9,11 @@
     .streak-range { font-size: 11.5px; fill: #94a3b8; }
     .hot { font-weight: 700; fill: #ff007f; }
   </style>
-
   <rect x="0.5" y="0.5" width="719" height="194" rx="4.5" fill="#0d1117" stroke="#00f5ff"/>
   <line x1="240" y1="22" x2="240" y2="173" stroke="#1f2937"/>
   <line x1="480" y1="22" x2="480" y2="173" stroke="#1f2937"/>
 
-  <text class="value" x="120" y="92" font-size="44" text-anchor="middle">585</text>
+  <text class="value" x="120" y="92" font-size="44" text-anchor="middle">631</text>
   <text class="label" x="120" y="120" text-anchor="middle">Total Contributions</text>
   <text class="range" x="120" y="143" text-anchor="middle">Jan 24 - Present</text>
 
