@@ -74,18 +74,14 @@ Off-screen           Introvert by default, extrovert in the terminal
 <div align="center">
 
 <!--
-  All cards below read straight from the GitHub API on every render, so the
-  numbers match the live contribution graph. The previous github-readme-stats
-  cards were dropped because its public deployment is paused and kept serving
-  a cached snapshot (347 commits / 487 contributions instead of the real total).
+  Cards are served by GitHub Stats Extended, the actively maintained successor of
+  github-readme-stats (the old vercel.app endpoint is paused and kept serving a
+  stale snapshot: 347 commits / 487 contributions). Same design, live data.
+  cache_seconds keeps the cards from sitting on a day-old render.
 -->
 
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arkap1502&theme=github_dark&bg_color=0d1117&border_color=00f5ff" alt="Contributions in the last year" />
-
-<br/>
-
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arkap1502&theme=github_dark&bg_color=0d1117&border_color=00f5ff" alt="GitHub stats" />
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arkap1502&theme=github_dark&bg_color=0d1117&border_color=ff007f" alt="Most used languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=arkap1502&show_icons=true&theme=synthwave&bg_color=0d1117&title_color=00f5ff&icon_color=ff007f&text_color=e2e8f0&border_color=00f5ff&cache_seconds=1800" alt="GitHub stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=arkap1502&layout=compact&theme=synthwave&bg_color=0d1117&title_color=00f5ff&text_color=e2e8f0&border_color=ff007f&cache_seconds=1800" alt="Most used languages" />
 
 <br/>
 
