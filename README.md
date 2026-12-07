@@ -69,28 +69,7 @@ Off-screen           Introvert by default, extrovert in the terminal
 
 ---
 
-## 03 / GitHub activity
-
-<div align="center">
-
-<!--
-  These SVGs are rendered by .github/workflows/update-cards.yml every 3 hours and
-  committed to profile/, so the numbers track the live contribution graph instead
-  of a third-party image cache. Edit the design in the workflow / scripts, not here.
--->
-
-<img height="175" src="./profile/stats.svg" alt="GitHub stats" />
-<img height="175" src="./profile/top-langs.svg" alt="Most used languages" />
-
-<br/>
-
-![GitHub streak](./profile/streak.svg)
-
-</div>
-
----
-
-## 04 / Find me
+## 03 / Find me
 
 <div align="center">
 
