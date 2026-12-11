@@ -14,7 +14,7 @@
   <text class="value" x="300" y="70">17</text>
   <g transform="translate(25 84) scale(0.66)" fill="none" stroke="#ff007f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></g>
   <text class="label" x="50" y="95">Total Commits (last year):</text>
-  <text class="value" x="300" y="95">540</text>
+  <text class="value" x="300" y="95">544</text>
   <g transform="translate(25 109) scale(0.66)" fill="none" stroke="#ff007f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></g>
   <text class="label" x="50" y="120">Total PRs:</text>
   <text class="value" x="300" y="120">1</text>
@@ -26,7 +26,7 @@
   <text class="value" x="300" y="170">21</text>
   <circle cx="400" cy="98" r="39" fill="none" stroke="#1f2937" stroke-width="5"/>
   <circle cx="400" cy="98" r="39" fill="none" stroke="#00f5ff" stroke-width="5"
-          stroke-linecap="round" pathLength="100" stroke-dasharray="24.1 100"
+          stroke-linecap="round" pathLength="100" stroke-dasharray="24.2 100"
           transform="rotate(-90 400 98)"/>
   <text class="grade" x="400" y="106" text-anchor="middle">C+</text>
 </svg>
