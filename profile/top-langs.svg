@@ -10,20 +10,20 @@
   <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#0d1117" stroke="#00f5ff"/>
   <text class="title" x="25" y="35">Most Used Languages</text>
   <g clip-path="url(#barClip)">
-  <rect x="25.00" y="60" width="211.09" height="8" fill="#3178c6"/>
-  <rect x="236.09" y="60" width="71.07" height="8" fill="#f1e05a"/>
-  <rect x="307.16" y="60" width="61.49" height="8" fill="#3572A5"/>
-  <rect x="368.65" y="60" width="50.91" height="8" fill="#e34c26"/>
-  <rect x="419.56" y="60" width="50.40" height="8" fill="#663399"/>
+  <rect x="25.00" y="60" width="211.13" height="8" fill="#3178c6"/>
+  <rect x="236.13" y="60" width="71.09" height="8" fill="#f1e05a"/>
+  <rect x="307.22" y="60" width="61.47" height="8" fill="#3572A5"/>
+  <rect x="368.69" y="60" width="50.89" height="8" fill="#e34c26"/>
+  <rect x="419.58" y="60" width="50.38" height="8" fill="#663399"/>
   <rect x="469.96" y="60" width="2.00" height="8" fill="#384d54"/>
   </g>
   <defs><clipPath id="barClip"><rect x="25" y="60" width="445" height="8" rx="4"/></clipPath></defs>
   <circle cx="30" cy="96" r="5" fill="#3178c6"/>
-  <text class="label" x="43" y="100" style="font-size:12.5px">TypeScript 47.44%</text>
+  <text class="label" x="43" y="100" style="font-size:12.5px">TypeScript 47.45%</text>
   <circle cx="255" cy="96" r="5" fill="#f1e05a"/>
-  <text class="label" x="268" y="100" style="font-size:12.5px">JavaScript 15.97%</text>
+  <text class="label" x="268" y="100" style="font-size:12.5px">JavaScript 15.98%</text>
   <circle cx="30" cy="120" r="5" fill="#3572A5"/>
-  <text class="label" x="43" y="124" style="font-size:12.5px">Python 13.82%</text>
+  <text class="label" x="43" y="124" style="font-size:12.5px">Python 13.81%</text>
   <circle cx="255" cy="120" r="5" fill="#e34c26"/>
   <text class="label" x="268" y="124" style="font-size:12.5px">HTML 11.44%</text>
   <circle cx="30" cy="144" r="5" fill="#663399"/>
