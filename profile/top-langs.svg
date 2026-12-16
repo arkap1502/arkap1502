@@ -10,8 +10,8 @@
   <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#0d1117" stroke="#00f5ff"/>
   <text class="title" x="25" y="35">Most Used Languages</text>
   <g clip-path="url(#barClip)">
-  <rect x="25.00" y="60" width="233.17" height="8" fill="#3178c6"/>
-  <rect x="258.17" y="60" width="64.27" height="8" fill="#f1e05a"/>
+  <rect x="25.00" y="60" width="233.18" height="8" fill="#3178c6"/>
+  <rect x="258.18" y="60" width="64.26" height="8" fill="#f1e05a"/>
   <rect x="322.44" y="60" width="55.57" height="8" fill="#3572A5"/>
   <rect x="378.01" y="60" width="46.01" height="8" fill="#e34c26"/>
   <rect x="424.02" y="60" width="45.54" height="8" fill="#663399"/>
