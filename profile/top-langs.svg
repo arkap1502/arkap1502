@@ -10,24 +10,24 @@
   <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#0d1117" stroke="#00f5ff"/>
   <text class="title" x="25" y="35">Most Used Languages</text>
   <g clip-path="url(#barClip)">
-  <rect x="25.00" y="60" width="233.00" height="8" fill="#3178c6"/>
-  <rect x="258.00" y="60" width="64.36" height="8" fill="#f1e05a"/>
-  <rect x="322.36" y="60" width="55.53" height="8" fill="#3572A5"/>
-  <rect x="377.89" y="60" width="45.97" height="8" fill="#e34c26"/>
-  <rect x="423.86" y="60" width="45.70" height="8" fill="#663399"/>
+  <rect x="25.00" y="60" width="231.69" height="8" fill="#3178c6"/>
+  <rect x="256.69" y="60" width="64.94" height="8" fill="#f1e05a"/>
+  <rect x="321.62" y="60" width="55.22" height="8" fill="#3572A5"/>
+  <rect x="376.84" y="60" width="47.01" height="8" fill="#663399"/>
+  <rect x="423.85" y="60" width="45.71" height="8" fill="#e34c26"/>
   <rect x="469.57" y="60" width="2.00" height="8" fill="#f0883e"/>
   </g>
   <defs><clipPath id="barClip"><rect x="25" y="60" width="445" height="8" rx="4"/></clipPath></defs>
   <circle cx="30" cy="96" r="5" fill="#3178c6"/>
-  <text class="label" x="43" y="100" style="font-size:12.5px">TypeScript 52.36%</text>
+  <text class="label" x="43" y="100" style="font-size:12.5px">TypeScript 52.06%</text>
   <circle cx="255" cy="96" r="5" fill="#f1e05a"/>
-  <text class="label" x="268" y="100" style="font-size:12.5px">JavaScript 14.46%</text>
+  <text class="label" x="268" y="100" style="font-size:12.5px">JavaScript 14.59%</text>
   <circle cx="30" cy="120" r="5" fill="#3572A5"/>
-  <text class="label" x="43" y="124" style="font-size:12.5px">Python 12.48%</text>
-  <circle cx="255" cy="120" r="5" fill="#e34c26"/>
-  <text class="label" x="268" y="124" style="font-size:12.5px">HTML 10.33%</text>
-  <circle cx="30" cy="144" r="5" fill="#663399"/>
-  <text class="label" x="43" y="148" style="font-size:12.5px">CSS 10.27%</text>
+  <text class="label" x="43" y="124" style="font-size:12.5px">Python 12.41%</text>
+  <circle cx="255" cy="120" r="5" fill="#663399"/>
+  <text class="label" x="268" y="124" style="font-size:12.5px">CSS 10.57%</text>
+  <circle cx="30" cy="144" r="5" fill="#e34c26"/>
+  <text class="label" x="43" y="148" style="font-size:12.5px">HTML 10.27%</text>
   <circle cx="255" cy="144" r="5" fill="#f0883e"/>
   <text class="label" x="268" y="148" style="font-size:12.5px">PLpgSQL 0.09%</text>
 </svg>
